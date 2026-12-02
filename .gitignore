@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-server/
+.wrangler/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite Database & Uploads
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+uploads/
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
