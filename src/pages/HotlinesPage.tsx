@@ -120,7 +120,7 @@ export function HotlinesPage() {
               <div>
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#0F294A] text-white font-extrabold text-sm">
+                    <div className="flex h-11 min-w-[48px] shrink-0 items-center justify-center rounded-xl bg-[#0F294A] px-2 text-white font-extrabold text-xs">
                       {ag.code}
                     </div>
                     <div>
